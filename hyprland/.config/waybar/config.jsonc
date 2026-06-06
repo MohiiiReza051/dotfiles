@@ -1,0 +1,58 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 28,
+    "spacing": 6,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["tray", "pulseaudio", "network", "battery", "cpu", "memory"],
+    
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1": "Ⅰ",
+            "2": "Ⅱ",
+            "3": "Ⅲ",
+            "4": "Ⅳ",
+            "5": "Ⅴ",
+            "6": "Ⅵ",
+            "7": "Ⅶ",
+            "8": "Ⅷ",
+            "9": "Ⅸ",
+            "10": "Ⅹ"
+    }
+},
+    "clock": {
+        "format": "{:%a %d %b  %H:%M}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+    "tray": {
+        "icon-size": 16,
+        "spacing": 8
+    },
+    "pulseaudio": {
+        "format": "  VOL {volume}%",
+        "format-muted": "  VOL MUTED",
+        "on-click": "pamixer -t"
+    },
+    "network": {
+        "format-wifi": "  NET {signalStrength}%",
+        "format-ethernet": "  NET WIRED",
+        "format-disconnected": "  NET OFF"
+    },
+    "battery": {
+        "format": "{icon}  BAT {capacity}%",
+        "format-charging": "  BAT {capacity}%",
+        "format-icons": ["", "", "", "", ""],
+        "states": {
+            "warning": 30,
+            "critical": 15
+        }
+    },
+    "cpu": {
+        "format": "  CPU {usage}%"
+    },
+    "memory": {
+        "format": "  RAM {used}G"
+    }
+}
