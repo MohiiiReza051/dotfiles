@@ -1,7 +1,6 @@
 * {
     border: none;
     border-radius: 0;
-    font-family: "JetBrains Mono Nerd Font", sans-serif;
     font-size: 11px;
     min-height: 0;
 }
@@ -10,6 +9,11 @@ window#waybar {
     background: #000000;
     color: #ffffff;
     border-bottom: 2px solid #303030;
+    font-family: "JetBrains Mono Nerd Font";
+}
+
+window#waybar #workspaces {
+    font-family: sans-serif;
 }
 
 #workspaces button {
